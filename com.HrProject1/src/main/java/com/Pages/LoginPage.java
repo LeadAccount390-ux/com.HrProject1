@@ -15,10 +15,12 @@ public class LoginPage {
 			CommonUtils.enterValue(getUsername(), "selenium");
 			CommonUtils.enterValue(getPassword(), "selenium");
 			CommonUtils.clickElement(getLogin());
+			System.out.println("welcome to GitHub");
 			
 		}catch(Exception e) {
 			
 			TestNGUtils.assertFail(e.getMessage());
+			
 		}
 	}
 	
@@ -39,7 +41,6 @@ public class LoginPage {
 					return by_welcomePage;
 				}
 	
-
 	}
 
 
