@@ -15,7 +15,7 @@ public class LoginPage {
 			CommonUtils.enterValue(getUsername(), "selenium");
 			CommonUtils.enterValue(getPassword(), "selenium");
 			CommonUtils.clickElement(getLogin());
-			
+			System.out.println("welcome to github");
 		}catch(Exception e) {
 			
 			TestNGUtils.assertFail(e.getMessage());
